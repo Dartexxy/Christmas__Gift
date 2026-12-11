@@ -85,7 +85,7 @@ export const treasureHuntConfig: TreasureHuntConfig = {
 	  'Zvládla si všetky úlohy a teraz je čas na tvoje prekvapenie 🥰',
 	  'A vieš, čo je na tom najlepšie? Celý čas ho máš bližšie, než si myslíš 😛',
 	],
-	location: 'Pozri sa pod sedačku, na ktorej celý deň sedíš 🎁',
+	location: 'Pozri sa pod sedačku, na ktorej práve sedíš 🎁',
 	closing: 'Veselé predčasné Vianoce, Ňufinka moja. Ľúbim Ťa! ❤️',
   },
 }
